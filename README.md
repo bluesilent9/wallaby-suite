@@ -10,7 +10,7 @@
 | [Wallaby Agent](https://github.com/bluesilent9/wallaby-agent/tree/Development) | Development | Independently verified local Bitcoin operations, signing and archive handling |
 | [Wallaby Popcorn](https://bluesilent9.github.io/wallaby-suite/popcorn/) | See platform hub | Your own media library, cinema browsing and SSH-connected playback |
 | [Wallaby Ripper](https://github.com/bluesilent9/wallaby-ripper) | V1 Stable | One-step Adobe ACSM-to-PDF downloads with automatic authorization and progress |
-| [Codex Reserve](https://github.com/bluesilent9/codex-reserve) | Android and Kubuntu | Codex usage and reserve pacing, with source and rebuild instructions |
+| [Wallaby Widget](https://github.com/bluesilent9/wallaby-widget) | Android and Kubuntu | Codex usage and reserve pacing, with source and rebuild instructions |
 
 ## Wallaby Wallet
 
