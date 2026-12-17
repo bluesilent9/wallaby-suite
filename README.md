@@ -6,24 +6,31 @@
 
 | Program | Status | Purpose |
 | --- | --- | --- |
-| [Wallaby Wallet](https://bluesilent9.github.io/wallaby-suite/wallet/) | Dashboard Server V1 Stable; Desktop Development | Family Bitcoin wallet management, multisig vaults, transactions, balances and tax working papers |
+| [Wallaby Wallet](https://bluesilent9.github.io/wallaby-suite/wallet/) | Desktop Development | Family Bitcoin wallet management, multisig vaults, transactions, balances and tax working papers |
+| [Wallaby Dashboard](https://bluesilent9.github.io/wallaby-suite/#dashboard) | V1 Stable | Self-hosted server for Wallaby services, starting with Wallet |
 | [Wallaby Wallet Desktop](https://github.com/bluesilent9/wallaby-wallet-desktop/tree/Development) | Development | Independently verified local Bitcoin operations, signing and archive handling |
 | [Wallaby Email](https://github.com/bluesilent9/wallaby-email) | V1 Stable | Local Betterbird mail drafts, calendar and contacts |
 | [Wallaby Popcorn](https://bluesilent9.github.io/wallaby-suite/popcorn/) | See platform hub | Your own media library, cinema browsing and SSH-connected playback |
 | [Wallaby Ripper](https://github.com/bluesilent9/wallaby-ripper) | V1 Stable | One-step Adobe ACSM-to-PDF downloads with automatic authorization and progress |
-| [Wallaby Widget](https://github.com/bluesilent9/wallaby-widget) | Android and Kubuntu | Codex usage and reserve pacing, with source and rebuild instructions |
+| [Wallaby Widget](https://github.com/bluesilent9/wallaby-widget) | Android and Kubuntu | Codex usage tracking, plus a Kubuntu desktop and lock-screen label with hostname and custom text |
 
 ## Wallaby Wallet
 
 <img src="wallet/logo.svg" width="96" alt="Wallaby Wallet — Wallaby and Bitcoin">
 
-[Wallaby Dashboard Server](https://github.com/bluesilent9/wallaby-dashboard-server) is the headless Bitcoin server for Wallaby Wallet. The installed Desktop displays it as Wallaby Dashboard. Wallet profiles and pending operations carry forward when upgrading.
+Wallaby Wallet can use Wallaby Dashboard for full functionality.
 
-- [Dashboard Server V1 Stable](https://github.com/bluesilent9/wallaby-dashboard-server/tree/Stable)
-- [Dashboard Server Development](https://github.com/bluesilent9/wallaby-dashboard-server/tree/Development)
 - [Wallet Desktop Development](https://github.com/bluesilent9/wallaby-wallet-desktop/tree/Development)
 
 The Android companion remains planned. Keep private keys and local approval on devices under your control.
+
+## Wallaby Dashboard
+
+Wallaby Dashboard is the self-hosted server for Wallaby services. V1 provides the Wallet backend; additional services are not part of V1.
+
+- [Dashboard Server V1 Stable](https://github.com/bluesilent9/wallaby-dashboard-server/tree/Stable)
+- [Dashboard Server Development](https://github.com/bluesilent9/wallaby-dashboard-server/tree/Development)
+- [Install and migrate](https://github.com/bluesilent9/wallaby-dashboard-server/blob/Stable/docs/CLEAN_INSTALL.md)
 
 ## Wallaby Ripper
 
