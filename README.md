@@ -6,8 +6,8 @@
 
 | Program | Status | Purpose |
 | --- | --- | --- |
-| [Wallaby Wallet](https://bluesilent9.github.io/wallaby-suite/wallet/) | Server V1 Build 23 Development; Android companion planned | Family Bitcoin wallet management, multisig vaults, transactions, balances and tax working papers |
-| [Wallaby Agent](https://github.com/bluesilent9/wallaby-agent/tree/Development) | Development | Independently verified local Bitcoin operations, signing and archive handling |
+| [Wallaby Wallet](https://bluesilent9.github.io/wallaby-suite/wallet/) | Dashboard Server V1 Stable; Desktop Development | Family Bitcoin wallet management, multisig vaults, transactions, balances and tax working papers |
+| [Wallaby Wallet Desktop](https://github.com/bluesilent9/wallaby-agent/tree/Development) | Development | Independently verified local Bitcoin operations, signing and archive handling |
 | [Wallaby Popcorn](https://bluesilent9.github.io/wallaby-suite/popcorn/) | See platform hub | Your own media library, cinema browsing and SSH-connected playback |
 | [Wallaby Ripper](https://github.com/bluesilent9/wallaby-ripper) | V1 Stable | One-step Adobe ACSM-to-PDF downloads with automatic authorization and progress |
 | [Wallaby Widget](https://github.com/bluesilent9/wallaby-widget) | Android and Kubuntu | Codex usage and reserve pacing, with source and rebuild instructions |
@@ -16,11 +16,13 @@
 
 <img src="wallet/logo.svg" width="96" alt="Wallaby Wallet — Wallaby and Bitcoin">
 
-Wallaby Wallet Server is the Bitcoin-focused successor to Wallaby Dashboard. Its code and Development installer now live in [wallaby-wallet-server](https://github.com/bluesilent9/wallaby-wallet-server). The interface uses Wallaby Wallet branding. Product versions restarted at V1 Build 1, with existing profiles and pending operations preserved by the package migration. Stable has no released Wallet Server version yet.
+[Wallaby Dashboard Server](https://github.com/bluesilent9/wallaby-dashboard-server) is the headless Bitcoin server for Wallaby Wallet. The installed Desktop displays it as Wallaby Dashboard. Wallet profiles and pending operations carry forward when upgrading.
 
-Server Build 2 includes OPAQUE account passwords, role-bound encrypted peer relaying and BTC-only mobile balance reads, using mobile loopback port 56444 separately from Agent port 56443. Existing profiles and builder progress are retained. The Android app and Agent QR screens are separate upcoming implementation stages; no mobile app or mobile spending feature is being released here. Local Agent review and approval remain mandatory.
+- [Dashboard Server V1 Stable](https://github.com/bluesilent9/wallaby-dashboard-server/tree/Stable)
+- [Dashboard Server Development](https://github.com/bluesilent9/wallaby-dashboard-server/tree/Development)
+- [Wallet Desktop Development](https://github.com/bluesilent9/wallaby-agent/tree/Development)
 
-The former Dashboard repository is retired. Current Bitcoin software and downloads are maintained in [Wallaby Wallet Server](https://github.com/bluesilent9/wallaby-wallet-server). Existing /dashboard/ website links lead to /wallet/. A future general server-management Dashboard is outside Wallaby Wallet’s Bitcoin-only scope.
+The Android companion remains planned. Keep private keys and local approval on devices under your control.
 
 ## Wallaby Ripper
 
