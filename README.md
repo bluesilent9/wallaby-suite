@@ -8,6 +8,7 @@
 | --- | --- | --- |
 | [Wallaby Wallet](https://bluesilent9.github.io/wallaby-suite/wallet/) | Dashboard Server V1 Stable; Desktop Development | Family Bitcoin wallet management, multisig vaults, transactions, balances and tax working papers |
 | [Wallaby Wallet Desktop](https://github.com/bluesilent9/wallaby-agent/tree/Development) | Development | Independently verified local Bitcoin operations, signing and archive handling |
+| [Wallaby Email](https://github.com/bluesilent9/wallaby-email) | V1 Stable | Local Betterbird mail drafts, calendar and contacts |
 | [Wallaby Popcorn](https://bluesilent9.github.io/wallaby-suite/popcorn/) | See platform hub | Your own media library, cinema browsing and SSH-connected playback |
 | [Wallaby Ripper](https://github.com/bluesilent9/wallaby-ripper) | V1 Stable | One-step Adobe ACSM-to-PDF downloads with automatic authorization and progress |
 | [Wallaby Widget](https://github.com/bluesilent9/wallaby-widget) | Android and Kubuntu | Codex usage and reserve pacing, with source and rebuild instructions |
