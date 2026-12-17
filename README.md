@@ -7,7 +7,7 @@
 | Program | Status | Purpose |
 | --- | --- | --- |
 | [Wallaby Wallet](https://bluesilent9.github.io/wallaby-suite/wallet/) | Dashboard Server V1 Stable; Desktop Development | Family Bitcoin wallet management, multisig vaults, transactions, balances and tax working papers |
-| [Wallaby Wallet Desktop](https://github.com/bluesilent9/wallaby-agent/tree/Development) | Development | Independently verified local Bitcoin operations, signing and archive handling |
+| [Wallaby Wallet Desktop](https://github.com/bluesilent9/wallaby-wallet-desktop/tree/Development) | Development | Independently verified local Bitcoin operations, signing and archive handling |
 | [Wallaby Email](https://github.com/bluesilent9/wallaby-email) | V1 Stable | Local Betterbird mail drafts, calendar and contacts |
 | [Wallaby Popcorn](https://bluesilent9.github.io/wallaby-suite/popcorn/) | See platform hub | Your own media library, cinema browsing and SSH-connected playback |
 | [Wallaby Ripper](https://github.com/bluesilent9/wallaby-ripper) | V1 Stable | One-step Adobe ACSM-to-PDF downloads with automatic authorization and progress |
@@ -21,7 +21,7 @@
 
 - [Dashboard Server V1 Stable](https://github.com/bluesilent9/wallaby-dashboard-server/tree/Stable)
 - [Dashboard Server Development](https://github.com/bluesilent9/wallaby-dashboard-server/tree/Development)
-- [Wallet Desktop Development](https://github.com/bluesilent9/wallaby-agent/tree/Development)
+- [Wallet Desktop Development](https://github.com/bluesilent9/wallaby-wallet-desktop/tree/Development)
 
 The Android companion remains planned. Keep private keys and local approval on devices under your control.
 
